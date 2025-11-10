@@ -1,14 +1,11 @@
-**📚 Navegación**
+**📚 DJConnect Wiki**
 
-**Inicio**
 - [🏠 Home](./Home)
+- [✨ Funcionalidades Actuales](./Funcionalidades-Actuales)
+- [🛠️ Tecnología y Arquitectura](./Tecnologia-y-Arquitectura)
+- [🗺️ Hoja de Ruta](./Hoja-de-Ruta)
+- [⚖️ Licencia](./Licencia)
 
-**Guías**
-- [🚀 Instalación](./Instalacion)
-- [📊 Analytics](./Analytics)
-- [❓ FAQ](./FAQ)
-
-**Enlaces**
-- [📖 README](../README.md)
-- [🐛 Issues](../issues)
-- [💬 Discussions](../discussions)
+**Enlaces Externos**
+- [📖 README Principal](../)
+- [🐛 Reportar Issues](../issues)
